@@ -1,0 +1,5 @@
+flask
+flask-cors
+python-telergram-bot
+MetaTrader5
+requests
