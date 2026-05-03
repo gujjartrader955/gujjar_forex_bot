@@ -1,5 +1,4 @@
 flask
 flask-cors
-python-telergram-bot
-MetaTrader5
+python-telegram-bot
 requests
